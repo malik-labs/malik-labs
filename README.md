@@ -28,7 +28,7 @@ Take a look through my repositories to explore my projects and technical work. F
 
 #  Currently Learning:
 
-![CompTIA Network+](https://img.shields.io/badge/CompTIA_Network%2B-Complete-C8202F?style=flat)
+![CompTIA Network+](https://img.shields.io/badge/CompTIA_Network%2B-Booked-C8202F?style=flat)
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security%2B-in_progress-C8202F?style=flat)
 ![Linux](https://img.shields.io/badge/Linux_(Raspberry_Pi)-in_progress-FCC624?style=flat&logo=linux&logoColor=black)
 
