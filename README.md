@@ -1,4 +1,4 @@
-#  Welcome, my name is Abdimalik
+#  Welcome, 
 
 I'm an IT professional with an interest in infrastructure and technical support, continually developing my knowledge through hands-on projects and practical experimentation. I use GitHub to document my work, showcase what I've built and share what I've learned along the way. My projects explore areas such as system administration, Windows infrastructure, endpoint support and IT service management.
 
