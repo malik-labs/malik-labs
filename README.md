@@ -1,9 +1,8 @@
-#  Welcome, my name is Abdimalik!
+#  Welcome, my name is Abdimalik
 
-I'm a cyber security student in London, working towards a first-line IT support role. I'm studying a **Level 5 HND in Digital Technologies (Cyber Sec)** part time, and I've completed a Level 3 Extended Diploma in IT achieving 
-**(D*DD)**. I learn by building and breaking things: I run a Windows domain in a VMware home lab and work through realistic simulated helpdesk tickets in Jira. Check out my projects to see what I have been up to! 
+I'm an IT professional with an interest in infrastructure and technical support, continually developing my knowledge through hands-on projects and practical experimentation. I use GitHub to document my work, showcase what I've built and share what I've learned along the way. My projects explore areas such as system administration, Windows infrastructure, endpoint support and IT service management.
 
-
+Take a look through my repositories to explore my projects and technical work. Feel free to connect with me on LinkedIn and follow my journey.
 
 
 🔎 **Currently looking for 1st-line / helpdesk roles.**
