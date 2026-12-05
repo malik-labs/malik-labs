@@ -40,6 +40,6 @@ Take a look through my repositories to explore my projects and technical work. F
 - 🤖 [**AI Job Application Tracker**](https://github.com/malik-labs/AI-Job-Application-Tracker): A serverless automation in Google Apps Script that reads my job emails with AI (OpenAI API), updates a live Google Sheets dashboard and sends Discord alerts and deadline reminders, with £0 hosting.
 - 🎓 [**IT Coursework (BTEC Level 3)**](https://github.com/malik-labs/IT-Coursework): Four Distinction-graded units with my code: a Google Drive cloud system built for five users, an IT support report and PC maintenance issue log, a Python tournament scoring program, and a six-page HTML/CSS/JavaScript website.
 
-# Most Used Languages:
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malik-labs&layout=compact&hide_border=true&langs_count=6&theme=github_dark" alt="Most used languages"/>
+
+
