@@ -5,7 +5,7 @@ I'm an IT professional with an interest in infrastructure and technical support,
 Take a look through my repositories to explore my projects and technical work. Feel free to connect with me on LinkedIn and follow my journey.
 
 
-🔎 **Currently looking for 1st-line / helpdesk roles.**
+🔎 **Currently 
 
 #  Tech Stack:
 
