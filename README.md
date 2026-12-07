@@ -15,6 +15,8 @@ Take a look through my repositories to explore my projects and technical work. F
 ![Group Policy](https://img.shields.io/badge/Group_Policy-003366?style=flat)
 ![DNS / DHCP](https://img.shields.io/badge/DNS_%2F_DHCP-5C2D91?style=flat)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=flat&logo=google&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
@@ -24,9 +26,6 @@ Take a look through my repositories to explore my projects and technical work. F
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat&logo=google&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat)
 ![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat)
-![Discord Webhooks](https://img.shields.io/badge/Discord_Webhooks-5865F2?style=flat&logo=discord&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)
 
 #  Currently Learning:
