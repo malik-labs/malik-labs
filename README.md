@@ -1,6 +1,6 @@
 #  Welcome, 
 
-I'm an IT professional with an interest in infrastructure and technical support, continually developing my knowledge through hands-on projects and practical experimentation. I use GitHub to document my work, showcase what I've built and share what I've learned along the way. My projects explore areas such as system administration, Windows infrastructure, endpoint support and IT service management.
+I'm an IT professional with an interest in infrastructure and technical support, continually developing my knowledge through hands-on projects and practical experimentation. I use GitHub to document my work, showcase what I've built and share what I've learned along the way. My projects explore areas such as system administration, Windows infrastructure, e
 
 Take a look through my repositories to explore my projects and technical work. Feel free to connect with me on LinkedIn and follow my journey.
 
