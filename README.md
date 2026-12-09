@@ -27,7 +27,8 @@ Take a look through my repositories to explore my projects and technical work. F
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat&logo=google&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat)
-
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)
 
 #  Currently Learning:
 
