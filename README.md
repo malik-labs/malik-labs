@@ -41,7 +41,7 @@ Take a look through my repositories to explore my projects and technical work. F
 - 🛠️ [**Active Directory Home Lab**](https://github.com/malik-labs/ActiveDirectoryLab): Built a Windows Server 2022 domain (AD DS, DNS, DHCP, Group Policy) with a Windows 11 client in VMware, documented in 19 steps with annotated screenshots. Then worked 8 simulated helpdesk tickets in Jira Service Management 
 - 🤖 [**AI Application Tracker**](https://github.com/malik-labs/AI-Application-Tracker): A serverless automation in Google Apps Script that reads my job emails with AI (OpenAI API), updates a live Google Sheets dashboard and sends Discord alerts and deadline reminders, with £0 hosting.
 - 💻 [**Windows Support How-Tos**](https://github.com/malik-labs/Windows-Support-How-Tos): Video guides with written steps for Windows Update, driver updates (including graphics drivers), Disk Cleanup, and drive optimisation.
-- 🎓 [**IT Coursework (BTEC Level 3)**](https://github.com/malik-labs/IT-Coursework): Four Distinction-graded units with my code: a Google Drive cloud system built for five users, an IT support report and PC maintenance issue log, a Python tournament scoring program, and a six-page HTML/CSS/JavaScript website.
+- 🎓 [**IT Coursework (Level 3)**](https://github.com/malik-labs/IT-Coursework): Four Distinction-graded units with my code: a Google Drive cloud system built for five users, an IT support report and PC maintenance issue log, a Python tournament scoring program, and a six-page HTML/CSS/JavaScript website.
 
 
 
