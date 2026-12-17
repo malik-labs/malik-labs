@@ -38,6 +38,7 @@ Take a look through my repositories to explore my projects and technical work. F
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security%2B-in_progress-C8202F?style=flat)
 ![Linux](https://img.shields.io/badge/Linux_(Raspberry_Pi)-in_progress-FCC624?style=flat&logo=linux&logoColor=black)
 
+
 # 📂 Projects:
 
 - 🛠️ [**Active Directory Home Lab**](https://github.com/malik-labs/ActiveDirectoryLab): Built a Windows Server 2022 domain (AD DS, DNS, DHCP, Group Policy) with a Windows 11 client in VMware, documented in 19 steps with annotated screenshots. Then worked 8 simulated helpdesk tickets in Jira Service Management 
