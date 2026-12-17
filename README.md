@@ -13,7 +13,7 @@ Take a look through my repositories to explore my projects and technical work. F
 ![Active Directory](https://img.shields.io/badge/Active_Directory-003366?style=flat)
 ![Group Policy](https://img.shields.io/badge/Group_Policy-003366?style=flat)
 ![DNS / DHCP](https://img.shields.io/badge/DNS_%2F_DHCP-5C2D91?style=flat)
-![Command Line](https://img.shields.io/badge/Command_Line_(CMD)-4D4D4D?style=flat&logo=windowsterminal&logoColor=white)
+![CMD](https://img.shields.io/badge/Command_Line_(CMD)-4D4D4D?style=flat&logo=windowsterminal&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
 ![PC Hardware](https://img.shields.io/badge/PC_Hardware-555555?style=flat)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat)
