@@ -40,7 +40,7 @@ Take a look through my repositories to explore my projects and technical work. F
 
 # 📂 Projects:
 
-- 🛠️ [**Active Directory Home Lab**](https://github.com/malik-labs/ActiveDirectoryLab): Built a Windows Server 2022 domain (AD DS, DNS, DHCP, Group Policy) with a Windows 11 client in VMware, documented in 19 steps with annotated screenshots. Then worked 8 simulated helpdesk tickets in Jira Service Management.
+- 🛠️ [**Active Directory Home Lab**](https://github.com/malik-labs/ActiveDirectoryLab): Built a Windows Server 2022 domain (AD DS, DNS, DHCP, Group Policy) with a Windows 11 client in VMware, documented in 19 steps with annotated screenshots. Then worked 8 sim helpdesk tickets in Jira Service Management.
 - ☁️ [**Microsoft 365, Entra ID and Intune Lab**](https://github.com/malik-labs/Microsoft365-Intune-Lab): The cloud side of my home lab. Set up a Microsoft 365 Business Premium tenant with licensed users, joined a Windows 11 VM to Entra ID, enrolled it in Intune and troubleshot a failing compliance policy.
 - 🤖 [**AI Application Tracker**](https://github.com/malik-labs/AI-Application-Tracker): A serverless automation in Google Apps Script that reads my emails with AI (OpenAI API), updates a live Google Sheets dashboard and sends Discord alerts and deadline reminders, with £0 hosting.
 - 💻 [**Windows Support How-Tos**](https://github.com/malik-labs/Windows-Support-How-Tos): Video guides with written steps for Windows Update, driver updates (including graphics drivers), Disk Cleanup, and drive optimisation.
